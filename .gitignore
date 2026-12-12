@@ -1,0 +1,6 @@
+out/
+lib/
+*.class
+*.jar
+.env
+.vscode/
