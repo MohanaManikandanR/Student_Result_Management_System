@@ -1,0 +1,27 @@
+Illustrative console output (with sample_data.sql loaded; not a live database capture)
+
+Connected to MySQL.
+
+STUDENT RESULT MANAGEMENT SYSTEM
+1. Add
+2. Update
+3. Delete
+4. Search
+5. View all
+6. Class report
+7. Exit
+Choice: 5
+-----------------------------------------------------------------------------------
+ID           Name                             Eng  Math   Sci  Total  Average Grade
+-----------------------------------------------------------------------------------
+S001         Arun                              85    90    80    255    85.00     A
+S002         Kumar                             75    80    70    225    75.00     B
+S003         Priya                             95    92    98    285    95.00    A+
+-----------------------------------------------------------------------------------
+Records: 3
+
+Choice: 6
+Students: 3
+Combined total: 765
+Class average: 85.00
+Highest total: 285
