@@ -41,7 +41,7 @@ Three subjects: English, Mathematics, Science. Total is out of 300; average is o
 ```
 ID           Name                             Eng  Math   Sci  Total  Average Grade
 S001         Arun                              85    90    80    255    85.00     A
-S002         Kumar                             75    80    70    225    75.00     B
+S002         Mani                              75    80    70    225    75.00     B
 S003         Priya                             95    92    98    285    95.00    A+
 ```
 
